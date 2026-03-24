@@ -1,0 +1,30 @@
+NARRATION SCRIPT 
+Hello, today I am going to explain my Python program.
+
+This program is a simple guessing game written in Python.
+The program is called "Guess the Correct Number".
+
+First, the program imports the random library.
+This library is used to generate random numbers.
+
+Next, the program prints a title on the screen.
+The title says "Guess the Correct Number".
+
+After that, the program creates a variable called "secret".
+This variable is a random number between one and ten.
+
+Then, the program starts a while loop.
+This loop allows the user to keep playing until the correct number is guessed.
+
+Inside the loop, the program asks the user to enter a number between one and ten.
+
+Now the system is checking the user's answer.
+The program compares the number entered by the user with the secret number.
+
+If the numbers are equal, the program prints "You Won! You chose the correct number!" and the loop stops.
+
+If the numbers are different, the program prints "You lost, try again", and the game continues.
+
+This program is a simple example of a guessing game using Python loops and conditions.
+
+Thank you.
